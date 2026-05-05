@@ -64,7 +64,7 @@
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• discharge_date → datetime format
 <br>
-🔍 Checked for missing values to ensure data quality
+• 🔍 Checked for missing values to ensure data quality
 
 <h3>🔍 Key Insights</h3>
 <h4>👥 Patient Demographics</h4>
