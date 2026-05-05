@@ -9,7 +9,7 @@
 <br>
 💡 The focus is on improving data quality, patient understanding, and financial analysis.
 <h3>🎯 Key Objectives</h3>
-🧹 Clean and standardize inconsistent patient records
+• 🧹 Clean and standardize inconsistent patient records
 <br>
 
 • 🔄 Convert raw data into analysis-ready format
