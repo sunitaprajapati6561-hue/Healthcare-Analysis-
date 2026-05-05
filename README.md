@@ -3,7 +3,7 @@
 
 <h3>📖 Project Overview</h3>
 
-•Raw healthcare data is often inconsistent and unstructured, leading to unreliable insights.
+• Raw healthcare data is often inconsistent and unstructured, leading to unreliable insights.
 <br>
 • This project demonstrates a complete data cleaning and exploratory analysis pipeline using Python to transform raw healthcare records into meaningful and actionable insights.
 <br>
@@ -18,7 +18,7 @@
 <br>
 • 💊 Identify trends in medical conditions & medication usage
 <br>
-•💰 Analyze billing patterns and financial impact
+• 💰 Analyze billing patterns and financial impact
 <br>
 • 📈 Visualize insights using statistical charts
 
@@ -37,7 +37,7 @@
 • Financials: Insurance Provider, Billing Amount
 <br>
 • Logistics: Admission Type, Admission Date, Discharge Date, Room Number
-<h4>🛠️ Tech Stack</h4>
+<h3>🛠️ Tech Stack</h3>
 <h4>| Tool       | Purpose                   |</h4>
 | ---------- | ------------------------- |
 <br>
@@ -119,7 +119,7 @@
 <img width="580" height="455" alt="image" src="https://github.com/user-attachments/assets/54a6a283-fdbc-4dfe-aea0-252c56f58d47" />
 <br>
 <h3>📁 Project Structure</h3>
-<h4></h4>📦 Healthcare-Data-Analysis</h4>
+<h4>📦 Healthcare-Data-Analysis</h4>
  ┣ 📄 Healthcare_Dataset.csv
 <br>
 ┣ 📜 Data_Cleaning_EDA.ipynb
@@ -128,17 +128,17 @@
 <br>
 ┗ 📄 README.md
 <h3>🚀 How to Run</h3>
-Clone the repository
+• Clone the repository
 <br>
-git clone <your-repo-link>
+• git clone <your-repo-link>
 <br>
-Install dependencies
+• Install dependencies
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pip install pandas matplotlib seaborn
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• pip install pandas matplotlib seaborn
 <br>
-Run the notebook
+• Run the notebook
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;jupyter notebook
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• jupyter notebook
 
 <h3>🧠 Key Learnings</h3>
 • Data cleaning is critical in healthcare analytics
